@@ -1,6 +1,0 @@
-interface:
-  display_name: "个人 IP 诊断"
-  short_description: "从真实经历诊断个人定位、内容主线、所处阶段与当前主要瓶颈"
-  default_prompt: "Use $jianghushuo-diagnosis to诊断我的个人 IP 当前最该解决什么。"
-policy:
-  allow_implicit_invocation: true
