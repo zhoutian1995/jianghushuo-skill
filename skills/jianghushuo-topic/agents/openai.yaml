@@ -1,0 +1,6 @@
+interface:
+  display_name: "真实选题提炼"
+  short_description: "从真实项目、经历、问题和用户反馈中提炼下一条具体内容选题"
+  default_prompt: "Use $jianghushuo-topic to从我的真实材料里选出下一条最该拍的内容。"
+policy:
+  allow_implicit_invocation: true

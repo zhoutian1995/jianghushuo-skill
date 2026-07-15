@@ -1,0 +1,6 @@
+interface:
+  display_name: "发布复盘"
+  short_description: "根据真实反馈区分传播、理解、信任与产品问题，只改一个主要变量"
+  default_prompt: "Use $jianghushuo-review to复盘这条已发布内容并给出下一次单变量改进。"
+policy:
+  allow_implicit_invocation: true

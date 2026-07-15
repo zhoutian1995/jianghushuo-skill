@@ -1,0 +1,6 @@
+interface:
+  display_name: "自媒体内容制作"
+  short_description: "把真实选题和个人材料制作成可直接发布的口播、图文或文章"
+  default_prompt: "Use $jianghushuo-content to把这个真实选题写成可直接使用的成稿。"
+policy:
+  allow_implicit_invocation: true
